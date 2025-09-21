@@ -1,0 +1,7 @@
+title: Coderon Demo
+description: Демо-шаблон, вдохновлённый Coderon Elements
+baseurl: ""
+url: ""
+theme: minima
+plugins:
+  - jekyll-feed
