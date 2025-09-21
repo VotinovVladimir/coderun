@@ -1,1 +1,0 @@
-console.log('Coderon Demo template loaded');
